@@ -1,4 +1,4 @@
-# Why Every Variable Is Now data2: The One-Liner
+# neon-data2-oneliner-20261208
 
 [![make.fun bounty](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 [![rank](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/freysiatiara/neon-data2-oneliner-20261208/rank.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
